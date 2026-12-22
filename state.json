@@ -8,20 +8,20 @@
    "fails": 0,
    "last_alert": 0,
    "last_error": "",
-   "last_ok": 1797815115.0981283
+   "last_ok": 1797912325.969644
   },
   "monitor-core": {
    "alerted": false,
    "fails": 0,
    "last_alert": 0,
    "last_error": "",
-   "last_ok": 1797815115.0982058
+   "last_ok": 1797912325.969713
   }
  },
  "meta": {
-  "heartbeat": "2026-12-21",
+  "heartbeat": "2026-12-22",
   "intake_since": "R4FBLTVT3Nem",
-  "last_run": 1797815115,
+  "last_run": 1797912325,
   "no_sources": {
    "last_alert": 1795577091.827688
   }
